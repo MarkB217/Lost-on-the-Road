@@ -3,9 +3,9 @@ using UnityEngine.SceneManagement;
 public class StartGame : MonoBehaviour
 {
 
-    public void LoadGame()
+    public void StartGameScene()
     {
-        SceneManager.LoadScene("Road Location");
+        SceneManager.LoadScene("RoadLocation");
     }
 
 }
