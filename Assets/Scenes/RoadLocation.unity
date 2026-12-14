@@ -1694,8 +1694,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 6693976549779377498, guid: 907b30498055b434da8735492fbf5af7, type: 3}
+      propertyPath: m_Volume
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6693976549779377498, guid: 907b30498055b434da8735492fbf5af7, type: 3}
       propertyPath: MaxDistance
-      value: 20
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6693976549779377498, guid: 907b30498055b434da8735492fbf5af7, type: 3}
+      propertyPath: MinDistance
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 6876705823354406313, guid: 907b30498055b434da8735492fbf5af7, type: 3}
       propertyPath: m_Mesh
